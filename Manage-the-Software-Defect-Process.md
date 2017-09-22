@@ -27,13 +27,13 @@ It is a process of improving quality and productivity by preventing the injectio
 
 Objective of defect Prevention process are:
 
-*    :poop:Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
-*    :poop:Reduction in number of defect category.
-*    :poop:Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.
-*    :poop:Reduction in the extent of defect escapes between the test phase and the release.
-*    :poop:Establish practice within projects to identify defects early in the process.
-*    :poop:Set goals for improving critical processes with team-level accountability.
-*    :poop:It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
+*:large_blue_circle:*    Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
+*    Reduction in number of defect category.
+*    Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.
+*    Reduction in the extent of defect escapes between the test phase and the release.
+*    Establish practice within projects to identify defects early in the process.
+*    Set goals for improving critical processes with team-level accountability.
+*    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
 ___
 ### References
 *    [Defect Management Process](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
