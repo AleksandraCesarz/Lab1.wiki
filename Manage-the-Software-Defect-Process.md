@@ -34,4 +34,4 @@ Objective of defect Prevention process are:
 ___
 ### References
 *    [Defect Management Process](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
-*    [diag1]: https://intensetesting.files.wordpress.com/2014/06/defect-management-process.png "Defect Management Process Diagram"
+*    [diag1]: https://intensetesting.files.wordpress.com/2014/06/defect-management-process.png [Defect Management Process Diagram]
