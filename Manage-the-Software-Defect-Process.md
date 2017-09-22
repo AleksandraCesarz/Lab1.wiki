@@ -33,4 +33,4 @@ Objective of defect Prevention process are:
 *    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
 ___
 ### References
-
+*    [Defect Management Process](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
