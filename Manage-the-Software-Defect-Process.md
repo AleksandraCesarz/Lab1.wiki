@@ -16,7 +16,7 @@ Defect Management Process is based on the following general principles:
 4.    Defect Resolution
 5.    Process Improvement
 
-![Defect Management Process Diagram](diag1)
+![Defect Management Process Diagram][diag1]
 ___
 
 ### 1. Defect Prevention: 
