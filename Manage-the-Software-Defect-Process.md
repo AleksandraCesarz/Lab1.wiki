@@ -13,11 +13,11 @@ Defect Management Process is based on the following general principles:
 
 | Order | Name |
 |-------|------|
-|   1   | Defect Prevention. |
-|   2   | Baseline Delivery. |
-|   3   | Defect Discovery. |
-|   4   | Defect Resolution. |
-|   5   | Process Improvement. |
+|   :one:   | Defect Prevention. |
+|   :two:   | Baseline Delivery. |
+|   :three:   | Defect Discovery. |
+|   :four:   | Defect Resolution. |
+|   :five:   | Process Improvement. |
 
 ![Defect Management Process Diagram][diag1]
 ___
@@ -27,14 +27,14 @@ It is a process of improving quality and productivity by preventing the injectio
 
 Objective of defect Prevention process are:
 
-*:large_blue_circle:*    Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
-*    Reduction in number of defect category.
-*    Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.
-*    Reduction in the extent of defect escapes between the test phase and the release.
-*    Establish practice within projects to identify defects early in the process.
-*    Set goals for improving critical processes with team-level accountability.
-*    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
+*:grinning:*    Identify and analyze the causes of defect, so that we reduce the occurrence of defect.  
+*:grinning:*    Reduction in number of defect category.  
+*:grinning:*    Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.  
+*:grinning:*    Reduction in the extent of defect escapes between the test phase and the release.  
+*:grinning:*    Establish practice within projects to identify defects early in the process.  
+*:grinning:*    Set goals for improving critical processes with team-level accountability.  
+*:grinning:*    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.  
 ___
 ### References
-*    [Defect Management Process](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
+*    [*Defect Management Process*](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
 *    [diag1]: https://intensetesting.files.wordpress.com/2014/06/defect-management-process.png "Defect Management Process Diagram"
