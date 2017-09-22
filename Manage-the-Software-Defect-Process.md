@@ -7,7 +7,7 @@ The cost of finding and correcting defects represents one of the most expensive 
 
 It is fact that it will not be possible to eliminate all defects from the software. While defects may be inevitable, we can minimize their number and impact on our projects. To do this, project management team needs to implement a defect management process (DMP) that focuses on preventing defects, finding defects as early as possible in the process, and minimizing the impact of defects.
 ___
-### Defect Management Process
+## Defect Management Process
 ___
 Defect Management Process is based on the following general principles:
 -    Defect Prevention
@@ -18,4 +18,17 @@ Defect Management Process is based on the following general principles:
 
 ![Defect Management Process Diagram](https://intensetesting.files.wordpress.com/2014/06/defect-management-process.png).
 ___
+
+### Defect Prevention: 
+It is a process of improving quality and productivity by preventing the injection of defects into a software product. It is virtually impossible to eliminate the defects altogether.
+
+Objective of defect Prevention process are:
+
+1.    Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
+2.    Reduction in number of defect category.
+3.    Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.
+4.    Reduction in the extent of defect escapes between the test phase and the release.
+5.    Establish practice within projects to identify defects early in the process.
+6.    Set goals for improving critical processes with team-level accountability.
+7.    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
 
