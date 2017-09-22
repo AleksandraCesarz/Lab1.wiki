@@ -31,4 +31,6 @@ Objective of defect Prevention process are:
 *    Establish practice within projects to identify defects early in the process.
 *    Set goals for improving critical processes with team-level accountability.
 *    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
+___
+### References
 
