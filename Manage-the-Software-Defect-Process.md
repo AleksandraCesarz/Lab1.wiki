@@ -1,4 +1,4 @@
-# Manage the Software Defect Process
+# Manage the Software Defect Process 
 ___
   Defect can be defined as an unexpected behavior of the software. No software exists without a defect or bug. The elimination of bugs from the software depends upon the efficiency of testing done on the software. A defect is basically the difference between the expected result and the actual result.
 A defect is a specific concern about the quality of an Application under Test (AUT).
@@ -10,6 +10,7 @@ ___
 ## Defect Management Process
 ___
 Defect Management Process is based on the following general principles:
+
 | Order | Name |
 |-------|------|
 |   1   | Defect Prevention. |
@@ -26,13 +27,13 @@ It is a process of improving quality and productivity by preventing the injectio
 
 Objective of defect Prevention process are:
 
-*    Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
-*    Reduction in number of defect category.
-*    Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.
-*    Reduction in the extent of defect escapes between the test phase and the release.
-*    Establish practice within projects to identify defects early in the process.
-*    Set goals for improving critical processes with team-level accountability.
-*    It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
+*    :poop:Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
+*    :poop:Reduction in number of defect category.
+*    :poop:Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and specification.
+*    :poop:Reduction in the extent of defect escapes between the test phase and the release.
+*    :poop:Establish practice within projects to identify defects early in the process.
+*    :poop:Set goals for improving critical processes with team-level accountability.
+*    :poop:It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and identified the defects.
 ___
 ### References
 *    [Defect Management Process](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
