@@ -10,11 +10,12 @@ ___
 ## Defect Management Process
 ___
 Defect Management Process is based on the following general principles:
-1.    Defect Prevention
-2.    Baseline Delivery
-3.    Defect Discovery
-4.    Defect Resolution
-5.    Process Improvement
+
+|1.    |Defect Prevention|
+|2.    |Baseline Delivery|
+|3.    |Defect Discovery|
+|4.    |Defect Resolution|
+|5.    |Process Improvement|
 
 ![Defect Management Process Diagram][diag1]
 ___
