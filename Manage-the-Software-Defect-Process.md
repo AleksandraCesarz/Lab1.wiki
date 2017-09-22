@@ -16,7 +16,7 @@ Defect Management Process is based on the following general principles:
 4.    Defect Resolution
 5.    Process Improvement
 
-![Defect Management Process Diagram](https://intensetesting.files.wordpress.com/2014/06/defect-management-process.png).
+![Defect Management Process Diagram](diag1)
 ___
 
 ### 1. Defect Prevention: 
@@ -34,3 +34,4 @@ Objective of defect Prevention process are:
 ___
 ### References
 *    [Defect Management Process](https://intensetesting.wordpress.com/2014/06/06/defect-management-process/)
+*    [diag1]: https://intensetesting.files.wordpress.com/2014/06/defect-management-process.png "Defect Management Process Diagram"
